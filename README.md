@@ -37,7 +37,7 @@ To run the Rising Phoenix Martial Arts Academy locally, follow these steps:
 
 1. Clone this repository to your local machine.
    ```bash
-   git clone https://github.com/kajal-rekha/rising-phoenix.git
+   git clone https://github.com/hasnainhawlader/rising-phoenix.git
    
  2.  Navigate to the project directory.
       cd rising-phoenix
@@ -55,3 +55,4 @@ To run the Rising Phoenix Martial Arts Academy locally, follow these steps:
 6. Open your browser and visit http://localhost:3000 to access the Rising Phoenix Martial Arts Academy.
 
      Thank you for your interest in the Rising Phoenix Martial Arts Academy! For any inquiries or feedback, please contact us at           info@risingphoenixmartialarts.com. 
+
